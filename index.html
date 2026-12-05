@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Model Canvas | Perfil profesional</title>
+  <style>
+    :root{--bg:#080d0a;--panel:#101a13;--green:#8dfc58;--muted:#a9b9ad;--line:#304834}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at top right,#193421 0,transparent 55%),var(--bg);color:#eff6ef;font:15px/1.55 system-ui,sans-serif}
+    main{max-width:1500px;margin:auto;padding:36px}
+    header{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:20px}
+    .tag,.num{font-family:monospace;letter-spacing:1.5px;color:var(--green)}
+    h1{font-size:clamp(32px,5vw,66px);line-height:1.05;letter-spacing:-2px;margin:12px 0}
+    h1 span{color:var(--green)}
+    p{margin:0;color:var(--muted)}
+    .canvas{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(2,minmax(175px,auto)) auto;gap:10px}
+    .block{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:19px;position:relative;overflow-wrap:anywhere}
+    .block:hover{border-color:var(--green)}
+    .num{font-size:12px}
+    h2{font-size:17px;line-height:1.2;margin:10px 0 13px}
+    ul{margin:0;padding-left:17px;color:#d7e3d9;font-size:14px}
+    li{margin:7px 0}
+    li::marker{color:var(--green)}
+    .partners{grid-area:1/1/3/3}
+    .activities{grid-area:1/3/2/5}
+    .resources{grid-area:2/3/3/5}
+    .value{grid-area:1/5/3/7;background:linear-gradient(155deg,#203b24,#101a13);border-color:var(--green)}
+    .value p{color:#e9f7e5;font-size:17px}
+    .relations{grid-area:1/7/2/9}
+    .channels{grid-area:2/7/3/9}
+    .customers{grid-area:1/9/3/11}
+    .cost{grid-area:3/1/4/6}
+    .income{grid-area:3/6/4/11}
+    .bottom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+    .bottom h2{color:var(--green)}
+    @media(max-width:1000px){.canvas{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.block{grid-area:auto}.value{grid-column:1/-1;grid-row:1}}
+    @media(max-width:560px){main{padding:18px}header{display:block}.canvas,.bottom{grid-template-columns:1fr}}
+    @page{size:A4 landscape;margin:9mm}
+    @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{background:var(--bg)}main{max-width:none;padding:10px}header{margin-bottom:10px;padding-bottom:10px}h1{font-size:35px;margin:5px 0}.canvas{grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(2,auto) auto;gap:6px}.block{padding:9px;break-inside:avoid}.partners{grid-area:1/1/3/3}.activities{grid-area:1/3/2/5}.resources{grid-area:2/3/3/5}.value{grid-area:1/5/3/7}.relations{grid-area:1/7/2/9}.channels{grid-area:2/7/3/9}.customers{grid-area:1/9/3/11}.cost{grid-area:3/1/4/6}.income{grid-area:3/6/4/11}h2{font-size:12px;margin:5px 0}ul,p,.value p{font-size:10px}li{margin:3px 0}.bottom{grid-template-columns:1fr 1fr;margin-top:6px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="tag">// MODELO DE NEGOCIO PERSONAL · 2026</div>
+        <h1>Business Model <span>Canvas.</span></h1>
+        <p>Ingeniería Informática / Ciberseguridad / Desarrollo de software</p>
+      </div>
+    </header>
+    <section class="canvas" aria-label="Nueve bloques del modelo de negocio">
+      <article class="block partners">
+        <span class="num">08 / NETWORK</span><h2>Socios clave</h2>
+        <ul><li>Institución Universitaria de Envigado.</li><li>Comunidad Bugs B0UNT3R: equipo #1 entre 2023 y 2025 en CTFTime.</li><li>Mentores y profesionales de seguridad.</li><li>Empresas tecnológicas y compañeros.</li></ul>
+      </article>
+      <article class="block activities">
+        <span class="num">07 / OPERATIONS</span><h2>Actividades clave</h2>
+        <ul><li>Investigación de vulnerabilidades en entornos autorizados.</li><li>Desarrollo y automatización.</li><li>Competencias CTF y formación continua.</li></ul>
+      </article>
+      <article class="block resources">
+        <span class="num">06 / TOOLKIT</span><h2>Recursos clave</h2>
+        <ul><li>Formación técnica y universitaria.</li><li>Experiencia en automatización de procesos.</li><li>Laboratorios, equipos e IA.</li></ul>
+      </article>
+      <article class="block value">
+        <span class="num">01 / CORE</span><h2>Propuesta de valor</h2>
+        <p>Combino desarrollo de software, automatización y ciberseguridad para crear soluciones tecnológicas seguras, eficientes e innovadoras.</p>
+        <ul><li>Pensamiento analítico.</li><li>Resolución de problemas reales.</li><li>Enfoque ético y aprendizaje constante.</li></ul>
+      </article>
+      <article class="block relations">
+        <span class="num">04 / TRUST</span><h2>Relaciones con clientes</h2>
+        <ul><li>Confianza y confidencialidad.</li><li>Comunicación transparente.</li><li>Responsabilidad y acompañamiento.</li></ul>
+      </article>
+      <article class="block channels">
+        <span class="num">03 / REACH</span><h2>Canales</h2>
+        <ul><li>LinkedIn y GitHub.</li><li>Portafolio profesional.</li><li>Eventos, CTF y contactos del sector.</li></ul>
+      </article>
+      <article class="block customers">
+        <span class="num">02 / TARGET</span><h2>Segmentos de clientes</h2>
+        <ul><li>Empresas tecnológicas y de ciberseguridad.</li><li>Organizaciones que necesitan proteger sus sistemas.</li><li>Startups y negocios que buscan automatizar procesos.</li><li>Empleadores del sector TI.</li></ul>
+      </article>
+      <article class="block cost">
+        <span class="num">09 / INVESTMENT</span><h2>Estructura de costos</h2>
+        <ul><li>Educación, cursos y certificaciones.</li><li>Hardware, licencias, laboratorios y servicios en la nube.</li><li>Tiempo de investigación y capacitación.</li></ul>
+      </article>
+      <article class="block income">
+        <span class="num">05 / REVENUE</span><h2>Fuentes de ingresos potenciales</h2>
+        <ul><li>Salario profesional en tecnología y ciberseguridad.</li><li>Proyectos de software y automatización.</li><li>Consultorías, auditorías autorizadas y Bug Bounty.</li></ul>
+      </article>
+    </section>
+    <section class="bottom">
+      <article class="block"><h2>Mi factor diferenciador</h2><p>Integro programación, inteligencia artificial, automatización y seguridad informática para abordar problemas desde distintas perspectivas.</p></article>
+      <article class="block"><h2>Mi objetivo profesional</h2><p>Convertirme en pentester profesional, investigar vulnerabilidades y contribuir a la protección de sistemas informáticos.</p></article>
+    </section>
+  </main>
+</body>
+</html>
